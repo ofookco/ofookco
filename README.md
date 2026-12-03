@@ -30,11 +30,12 @@
 
 ---
 
-## Leadership, Headquarters & Verified Links
+## Leadership, Presence & Verified Links
 
 - **Founder & Technical Lead:** [م. محمد يسري (AR)](https://ofook.com/%D9%85%D8%AD%D9%85%D8%AF-%D9%8A%D8%B3%D8%B1%D9%8A/) | [Mohamed Yossry (EN)](https://ofook.com/en/mohamed-yossry/)
 - **Website:** [https://ofook.com/](https://ofook.com/) | [English Hub](https://ofook.com/en/)
-- **Jeddah Headquarters (المقر الرئيسي):** Al-Bawadi Commercial Center, Al Bawadi District, King Fahd Rd, 2nd Floor, Office 5, Jeddah 23443, Saudi Arabia (`21.5963936, 39.1726265`)
-- **Madinah:** On-site client consultations and technical workshops
+- **Jeddah & KSA Presence (نطاق الخدمة):** Jeddah, Saudi Arabia (Service Area: KSA & GCC — remote technical discovery via Google Meet & private on-demand meetings in Jeddah)
+- **Contracting & Tax Entity (Saudi Arabia):** مؤسسة الصروح الراقية للمقاولات العامة | CR: `4031274659` | VAT (15%): `310815261300003`
+- **Discovery & Consultation:** Online technical sessions via Google Meet for all regions of Saudi Arabia and the GCC
 - **Contact:** `+966 56 905 8156` | `info@ofook.com`
 - **Official Channels:** [YouTube (@ofookcom)](https://www.youtube.com/@ofookcom) | [LinkedIn (Ofook IT)](https://www.linkedin.com/company/18403762/) | [X (@ofookcom)](https://x.com/ofookcom) | [DEV Community (@ofookit)](https://dev.to/ofookit) | [GoodFirms](https://www.goodfirms.co/company/ofook-it)
